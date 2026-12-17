@@ -12,6 +12,8 @@
 [![OWASP Top-10](https://img.shields.io/badge/Security-OWASP%20Top--10%20AST-F43F5E)](src/devops_studio/security_auditor_agent.py)
 [![Bilingual AR/EN](https://img.shields.io/badge/Language-Arabic%20RTL%20%2B%20English-8B5CF6)](web/index.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madonamero8-ship-it-arabic-multi-agent-devops-studio-1e4e52ff/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madonamero8-ship-it-arabic-multi-agent-devops-studio-1e4e52ff)
+
 
 Built by **Eng. Ibrahim Elghazaly** — AI Solutions Lead @ **ELARABY Group** | Founder @ **Learn AI Academy**
 🌐 [Learn AI Academy](https://tantajobs.com) · 🤖 [AI Agents Directory](https://tantajobs.com/for-agents) · 💬 [WhatsApp +20 109 803 0332](https://wa.me/201098030332)
